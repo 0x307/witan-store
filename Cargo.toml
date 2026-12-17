@@ -1,0 +1,20 @@
+[package]
+name = "witan-store"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.87"
+description = "Atomic checkpoint and ordered key-value store with memory and SQLite backends"
+keywords = ["storage", "key-value", "checkpoint", "sqlite", "atomic"]
+categories = ["database", "data-structures"]
+license = "Apache-2.0"
+repository = "https://github.com/0x307/witan-store"
+homepage = "https://0x307.com/crates"
+documentation = "https://docs.rs/witan-store"
+readme = "README.md"
+
+[features]
+sqlite = ["dep:rusqlite"]
+
+[dependencies]
+rusqlite = { version = "0.38", features = ["bundled"], optional = true }
+thiserror = "2"
