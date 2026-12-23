@@ -1,8 +1,8 @@
 [package]
 name = "witan-store"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
-rust-version = "1.87"
+rust-version = "1.89"
 description = "Atomic checkpoint and ordered key-value store with memory and SQLite backends"
 keywords = ["storage", "key-value", "checkpoint", "sqlite", "atomic"]
 categories = ["database", "data-structures"]
